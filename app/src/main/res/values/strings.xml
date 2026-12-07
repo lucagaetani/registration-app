@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Screen Recorder</string>
+    <string name="tile_label">Screen recorder</string>
+    <string name="tile_subtitle_stop">Tap to stop</string>
+    <string name="start">Start recording</string>
+    <string name="stop">Stop recording</string>
+    <string name="sound">Sound</string>
+    <string name="sound_none">No sound</string>
+    <string name="sound_internal">Phone sound (games, videos, music)</string>
+    <string name="sound_mic">Microphone</string>
+    <string name="sound_both">Phone sound + microphone</string>
+    <string name="add_tile">Add button to Quick Settings</string>
+    <string name="status_idle">Not recording</string>
+    <string name="status_rec">● Recording…</string>
+    <string name="last_error">Last error: %1$s</string>
+    <string name="info">Videos are saved to Movies/ScreenRecords and appear in your Gallery.\n\nPhone sound needs Android 10 or newer. Android asks for the \"record audio\" permission because capturing the phone\'s own sound uses it too. Some apps (phone calls, Netflix and similar) block their sound from being recorded. On Android 14+, choose \"Entire screen\" to capture sound from every app.\n\nTo add the button manually: swipe down twice from the top of the screen, tap the pencil / ⋮ → Edit buttons, then drag \"Screen recorder\" into the active buttons.</string>
+
+    <string name="tile_added">Button added to Quick Settings</string>
+    <string name="tile_already">The button is already in Quick Settings</string>
+    <string name="tile_manual">Swipe down twice → pencil / ⋮ → Edit buttons → drag \"Screen recorder\" in</string>
+
+    <string name="notif_channel">Screen recording</string>
+    <string name="notif_starting">Starting screen recording…</string>
+    <string name="notif_recording">Recording screen</string>
+    <string name="notif_text">Tap Stop to finish and save the video</string>
+    <string name="action_stop">Stop</string>
+    <string name="saved_title">Screen recording saved</string>
+    <string name="saved_text">Tap to watch • Movies/ScreenRecords</string>
+
+    <string name="err_permission">Screen capture permission was not granted</string>
+    <string name="err_start">Could not start recording: %1$s</string>
+    <string name="err_nothing_recorded">Recording too short: no video was saved</string>
+    <string name="warn_no_sound">Sound is not available on this phone: recording without sound</string>
+</resources>
