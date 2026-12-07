@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Registra schermo</string>
+    <string name="tile_label">Registra schermo</string>
+    <string name="tile_subtitle_stop">Tocca per fermare</string>
+    <string name="start">Avvia registrazione</string>
+    <string name="stop">Interrompi registrazione</string>
+    <string name="sound">Audio</string>
+    <string name="sound_none">Nessun audio</string>
+    <string name="sound_internal">Audio del telefono (giochi, video, musica)</string>
+    <string name="sound_mic">Microfono</string>
+    <string name="sound_both">Audio del telefono + microfono</string>
+    <string name="add_tile">Aggiungi il pulsante alle Impostazioni rapide</string>
+    <string name="status_idle">Registrazione non attiva</string>
+    <string name="status_rec">● Registrazione in corso…</string>
+    <string name="last_error">Ultimo errore: %1$s</string>
+    <string name="info">I video vengono salvati in Movies/ScreenRecords e compaiono nella Galleria.\n\nL\'audio del telefono richiede Android 10 o superiore. Android chiede il permesso \"registrare audio\" perché serve anche per catturare l\'audio del telefono. Alcune app (chiamate, Netflix e simili) impediscono la registrazione del loro audio. Su Android 14 e successivi scegli \"Schermo intero\" per registrare l\'audio di tutte le app.\n\nPer aggiungere il pulsante a mano: scorri due volte verso il basso dall\'alto dello schermo, tocca la matita / ⋮ → Modifica pulsanti, poi trascina \"Registra schermo\" tra i pulsanti attivi.</string>
+
+    <string name="tile_added">Pulsante aggiunto alle Impostazioni rapide</string>
+    <string name="tile_already">Il pulsante è già nelle Impostazioni rapide</string>
+    <string name="tile_manual">Scorri due volte verso il basso → matita / ⋮ → Modifica pulsanti → trascina \"Registra schermo\"</string>
+
+    <string name="notif_channel">Registrazione schermo</string>
+    <string name="notif_starting">Avvio della registrazione…</string>
+    <string name="notif_recording">Registrazione dello schermo</string>
+    <string name="notif_text">Tocca Interrompi per terminare e salvare il video</string>
+    <string name="action_stop">Interrompi</string>
+    <string name="saved_title">Registrazione salvata</string>
+    <string name="saved_text">Tocca per guardarla • Movies/ScreenRecords</string>
+
+    <string name="err_permission">Permesso di registrazione dello schermo non concesso</string>
+    <string name="err_start">Impossibile avviare la registrazione: %1$s</string>
+    <string name="err_nothing_recorded">Registrazione troppo breve: nessun video salvato</string>
+    <string name="warn_no_sound">Audio non disponibile su questo telefono: registrazione senza audio</string>
+</resources>
