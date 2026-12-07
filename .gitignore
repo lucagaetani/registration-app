@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+
+# build outputs (share APKs through GitHub Releases)
+*.apk
+*.aab
